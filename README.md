@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simple React JS Project
 
 ## What is the use of this Repo
@@ -75,3 +76,6 @@ https://github.com/facebook/create-react-app
 **ReactJS** : Refer to https://reactjs.org/ to understand the concepts of ReactJS
 
 **React Bootstrap** : Refer to https://react-bootstrap.github.io/getting-started/introduction/ to understand how to use React Bootstrap
+=======
+# Simple-reactjs-app
+>>>>>>> 56322d356459b248d289e65649a477f3161a4ad4
